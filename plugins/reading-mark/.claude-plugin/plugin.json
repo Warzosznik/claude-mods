@@ -1,0 +1,10 @@
+{
+  "name": "reading-mark",
+  "version": "0.1.0",
+  "description": "Zakładka czytania: maluje wiadomości Claude'a od wybranej w górę, żeby było widać, gdzie skończyłeś czytać.",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "Warzosznik"
+  },
+  "license": "MIT"
+}

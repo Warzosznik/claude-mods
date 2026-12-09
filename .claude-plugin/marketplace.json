@@ -1,0 +1,13 @@
+{
+  "name": "warzosznik-mods",
+  "owner": { "name": "Warzosznik" },
+  "metadata": { "description": "Własne mody Claude Code." },
+  "plugins": [
+    {
+      "name": "reading-mark",
+      "source": "./plugins/reading-mark",
+      "description": "Zakładka czytania: /tu wstawia dwie poziome kreski; kolorowanie wiadomości tam, gdzie aplikacja rysuje mody.",
+      "version": "0.1.0"
+    }
+  ]
+}
