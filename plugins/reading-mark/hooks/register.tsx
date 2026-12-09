@@ -95,7 +95,7 @@ async function paint($: EngineInterface, requestId: string, text: string, color:
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
-    await $.command.register({ name: 'tu', description: 'Wstawia dwie poziome kreski: tu skończyłem czytać' })
+    await $.command.register({ name: 'tu', description: 'Wstawia dwie poziome kreski: tu skończyłem czytać', immediate: true })
     const stored = await $.store.get(RECENT_KEY)
     if (Array.isArray(stored) && stored.every(c => typeof c === 'string')) {
       await update($, recent, () => (stored as string[]).slice(0, 3))
